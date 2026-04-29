@@ -4,17 +4,17 @@
     "attributes": {
         "reagents": {
             "runestory:rune-air": 4,
-            "runestory:rune-soul": 1,
-            "runestory:rune-gamma": 1
+            "runestory:rune-soul": 2,
+            "runestory:rune-delta": 2
         },
         "reagentnames": [
             "runestory:item-rune-air",
             "runestory:item-rune-soul",
-            "runestory:item-rune-gamma"
+            "runestory:item-rune-delta"
         ],
         "langCode": "windstoredsc",
         "spelltype": "util",
-        "spelltier": 3
+        "spelltier": 4
     },
     "imgpath": "windstore"
 }
