@@ -1,0 +1,98 @@
+﻿[
+    {
+        "ingredientPattern": "H,C,H",
+        "ingredients": {
+            "C": {
+                "type": "item",
+                "code": "game:basket-normal-*"
+            },
+            "H": {
+                "type": "item",
+                "code": "rune-blank"
+            }
+        },
+        "width": 1,
+        "height": 3,
+        "output": {
+    "type": "item",
+            "code": "runebag-multiprimitive"
+        }
+    },
+    {
+    "ingredientPattern": "H,C",
+        "ingredients": {
+        "C": {
+            "type": "item",
+                "code": "runebag-multiprimitive"
+            },
+            "H": {
+            "type": "block",
+                "code": "game:linen-*-down"
+            }
+    },
+        "width": 1,
+        "height": 2,
+        "output": {
+        "type": "item",
+            "code": "runebag-multilinen"
+        }
+},
+    {
+    "ingredientPattern": "H,C,H",
+        "ingredients": {
+        "C": {
+            "type": "item",
+                "code": "game:linensack"
+            },
+            "H": {
+            "type": "item",
+                "code": "rune-blank"
+            }
+    },
+        "width": 1,
+        "height": 3,
+        "output": {
+        "type": "item",
+            "code": "runebag-multilinen"
+        }
+},
+    {
+    "ingredientPattern": "H_,CH,H_",
+        "ingredients": {
+        "C": {
+            "type": "item",
+                "code": "runebag-multilinen"
+            },
+            "H": {
+            "type": "item",
+                "code": "game:leather-normal-plain",
+                "quantity": 2
+            }
+    },
+        "width": 2,
+        "height": 3,
+        "output": {
+        "type": "item",
+            "code": "runebag-multileather"
+        }
+},
+    {
+    "ingredientPattern": "H,C,H",
+        "ingredients": {
+        "C": {
+            "type": "item",
+                "code": "game:backpack-normal"
+            },
+            "H": {
+            "type": "item",
+                "code": "rune-blank"
+            }
+    },
+        "width": 1,
+        "height": 3,
+        "output": {
+        "type": "item",
+            "code": "runebag-multileather"
+        }
+}
+]

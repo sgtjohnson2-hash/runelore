@@ -23,6 +23,25 @@
         "ingredients": {
             "C": {
                 "type": "item",
+                "code": "runebag-primitive"
+            },
+            "H": {
+                "type": "block",
+                "code": "game:linen-*-down"
+            }
+        },
+        "width": 1,
+        "height": 2,
+        "output": {
+            "type": "item",
+            "code": "runebag-linen"
+        }
+    },
+    {
+        "ingredientPattern": "H,C",
+        "ingredients": {
+            "C": {
+                "type": "item",
                 "code": "game:linensack"
             },
             "H": {
@@ -35,6 +54,26 @@
         "output": {
             "type": "item",
             "code": "runebag-linen"
+        }
+    },
+    {
+        "ingredientPattern": "H_,CH,H_",
+        "ingredients": {
+            "C": {
+                "type": "item",
+                "code": "runebag-linen"
+            },
+            "H": {
+                "type": "item",
+                "code": "game:leather-normal-plain",
+                "quantity": 2
+            }
+        },
+        "width": 2,
+        "height": 3,
+        "output": {
+            "type": "item",
+            "code": "runebag-leather"
         }
     },
     {
