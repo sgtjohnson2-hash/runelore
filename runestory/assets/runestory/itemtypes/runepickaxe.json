@@ -14,35 +14,43 @@
         "handle": { "base": "game:block/stone/rock/basalt1" },
         "metal": { "base": "game:block/metal/ingot/{metal}" }
     },
-    "attributes": {
-        "heldItemPitchFollow": 0.9,
-        "attachableToEntity": { "categoryCode": "toolholding" },
-        "toolrackTransform": {
-            "rotation": {
-                "y": 2.5,
-                "z": -1
-            },
-            "translation": {
-                "x": -0.1,
-                "y": 0.59
-            },
-            "scale": 1.25
-        },
-        "groundStorageTransform": {
-            "translation": {
-                "x": 0,
-                "y": 0.1,
-                "z": -0.105
-            },
-            "rotation": {
-                "x": 20,
-                "y": 88,
-                "z": -87
-            },
-            "scale": 0.88
-        },
-        "slotRefillIdentifier": "pickaxe"
+  "attributes": {
+    "runeChanceByType": {
+      "*-copper": 0.025,
+      "*-blackbronze": 0.06,
+      "*-iron":  0.05,
+      "*-silver":  0.07,
+      "*-gold": 0.075,
+      "*": 0.0025
     },
+    "heldItemPitchFollow": 0.9,
+    "attachableToEntity": { "categoryCode": "toolholding" },
+    "toolrackTransform": {
+      "rotation": {
+        "y": 2.5,
+        "z": -1
+      },
+      "translation": {
+        "x": -0.1,
+        "y": 0.59
+      },
+      "scale": 1.25
+    },
+    "groundStorageTransform": {
+      "translation": {
+        "x": 0,
+        "y": 0.1,
+        "z": -0.105
+      },
+      "rotation": {
+        "x": 20,
+        "y": 88,
+        "z": -87
+      },
+      "scale": 0.88
+    },
+    "slotRefillIdentifier": "pickaxe"
+  },
     "behaviors": [
         {
             "name": "GroundStorable",
