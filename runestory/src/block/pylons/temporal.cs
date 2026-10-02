@@ -10,11 +10,12 @@ namespace runestory.src.block.pylons
 {
     public class TemporalPylonBe : BlockEntity
     {
+        private long ticklist;
         public override void Initialize(ICoreAPI api)
         {
             base.Initialize(api);
 
-            api.World.RegisterGameTickListener(PylonTick, 15000);
+            ticklist = api.World.RegisterGameTickListener(PylonTick, 15000);
         }
 
         public void PylonTick(float dt)
@@ -30,6 +31,11 @@ namespace runestory.src.block.pylons
                     beh.OwnStability += 0.005f*dt;
                 }
             }
+        }
+        public override void OnBlockRemoved()
+        {
+            Api.World.UnregisterGameTickListener(ticklist);
+            base.OnBlockRemoved();
         }
     }
 }
