@@ -34,6 +34,11 @@ namespace runelore
             api.RegisterEntity("runelorespellraise", typeof(SpellRaise));
             api.RegisterEntity("runelorespellcorpseburst", typeof(SpellCorpseBurst));
             api.RegisterEntity("runelorespellscry", typeof(SpellScry));
+            api.RegisterEntity("runelorespellattune", typeof(SpellAttune));
+            api.RegisterEntity("runelorespellteleport", typeof(SpellTeleport));
+            api.RegisterEntity("runelorespellportal", typeof(SpellPortal));
+            api.RegisterEntity("runelorespellcloseportal", typeof(SpellClosePortal));
+            api.RegisterEntity("runeloreportal", typeof(EntityPortal));
             api.RegisterEntityBehaviorClass("runeloreeffects", typeof(RuneloreEffects));
             api.RegisterEntityBehaviorClass("runelorerisen", typeof(EntityBehaviorRisen));
             api.RegisterEntityBehaviorClass("runeloremaster", typeof(EntityBehaviorRuneloreMaster));

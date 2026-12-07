@@ -296,6 +296,23 @@ namespace runelore
             world.SpawnPriorityEntity(ent);
         }
 
+        /// <summary>Where the caster's teleport and portals lead (set by the "attune" spell, or here by AI mods).</summary>
+        public static Vec3d? GetAnchor(Entity caster) => Portals.Anchor(caster);
+        public static void SetAnchor(Entity caster, Vec3d at) => Portals.SetAnchor(caster, at);
+        /// <summary>The caster has a portal open now.</summary>
+        public static bool HasOpenPortal(Entity caster) => Portals.OpenPairOf(caster) != 0;
+        /// <summary>The near and far ends of the caster's open portal, if any (null while the far side loads).</summary>
+        public static (Vec3d near, Vec3d far)? OpenPortalEnds(Entity caster)
+        {
+            long pair = Portals.OpenPairOf(caster);
+            if (pair == 0 || !Portals.Open.TryGetValue(pair, out var p)) return null;
+            var a = caster.World.GetEntityById(p.a); var b = caster.World.GetEntityById(p.b);
+            if (a == null) return null;
+            return (a.Pos.XYZ, b?.Pos.XYZ ?? a.Pos.XYZ);
+        }
+        /// <summary>Close the caster's portal without a cast (the caster lets it go). True if one was open.</summary>
+        public static bool ClosePortal(Entity caster) => Portals.Close(caster.Api, caster);
+
         public static string FailMessage(string reason) => reason switch
         {
             "cooldown" => Lang.Get("runelore:cast-fail-toosoon"),

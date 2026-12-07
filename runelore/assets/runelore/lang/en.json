@@ -440,5 +440,18 @@
   "hbschools-title": "(Runelore) The ten schools",
   "hbschools-text": "Every spell belongs to a school: Evocation (raw force, fire, frost, lightning), Restoration (healing and cleansing), Nature (growth, roots, thorns), Abjuration (wards and dispelling), Enchantment (strengthening and weakening), Transmutation (reshaping matter), Conjuration (light, storage, stepping through space), Divination (sensing life, ore and taint), Illusion (veils and confusion) and Necromancy (death, bone and the risen dead).<br><br>The seven Runelore classes each start knowing the first spells of their schools and cast them more strongly. Open the spellbook with F to choose the spell your cast key (R) fires; the filter buttons sort by school and tier.<br><br>Necromancers can raise a corpse as a servant that guards them, fights whoever hurts them and crumbles after a few minutes.",
   "hbforbidden-title": "(Runelore) Forbidden knowledge",
-  "hbforbidden-text": "Some spells are never taught by research scrolls. They are found only in forbidden tomes, which turn up rarely when you break loot vessels in ruins.<br><br>To study a tome you must already know enough spells of its school. Studying is a gamble: success teaches the spell, failure can wound you, unsettle your mind, sicken you or mark you, and the tome may crumble.<br><br>Every attempt, and every cast of a forbidden spell, leaves <strong>taint</strong>. Taint fades slowly over days. Others can sense it with the right magic, and those who hunt witches watch for it. The Purify spell scrubs some away."
+  "hbforbidden-text": "Some spells are never taught by research scrolls. They are found only in forbidden tomes, which turn up rarely when you break loot vessels in ruins.<br><br>To study a tome you must already know enough spells of its school. Studying is a gamble: success teaches the spell, failure can wound you, unsettle your mind, sicken you or mark you, and the tome may crumble.<br><br>Every attempt, and every cast of a forbidden spell, leaves <strong>taint</strong>. Taint fades slowly over days. Others can sense it with the right magic, and those who hunt witches watch for it. The Purify spell scrubs some away.",
+  "attune": "Attune",
+  "attunedsc": "Fix your anchor where you stand. Teleport and portals lead here.",
+  "teleport": "Teleport",
+  "teleportdsc": "Step alone to your anchor, however far.",
+  "portal": "Open Portal",
+  "portaldsc": "Open a door two blocks ahead to your anchor. Anyone may step through, either way, until you close it or it fades (5 minutes).",
+  "closeportal": "Close Portal",
+  "closeportaldsc": "Shut your open portal, both ends.",
+  "attune-done": "Your anchor is set here.",
+  "no-anchor": "You have no anchor. Cast Attune where you want to return.",
+  "no-portal": "You have no portal open.",
+  "item-creature-portal": "Portal",
+  "entity-portal": "Portal"
 }
