@@ -64,10 +64,13 @@ namespace runelore
                 }
             }, 10000);
 
-            double lastHours = api.World.Calendar.TotalHours;
+            // The calendar does not exist yet while mods start: begin counting on the first tick
+            double lastHours = -1;
             api.Event.RegisterGameTickListener(dt =>
             {
+                if (api.World.Calendar == null) return;
                 double now = api.World.Calendar.TotalHours;
+                if (lastHours < 0) { lastHours = now; return; }
                 float decay = (float)((now - lastHours) / 24.0 * RMS_LoadedConfig.TaintDecayPerDay);
                 lastHours = now;
                 if (decay <= 0) return;
