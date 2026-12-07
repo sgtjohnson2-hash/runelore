@@ -1,0 +1,14 @@
+
+    {
+        "code": "makerunechisel",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 1 },
+            "reagents": {
+                "game:chisel-copper": 1
+            },
+            "outputs": {
+                "runelore:runicchisel": 1
+            }
+        }
+    }

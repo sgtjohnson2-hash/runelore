@@ -1,0 +1,21 @@
+{
+    "code": "growsapling",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-water": 8,
+      "runelore:rune-earth": 8,
+      "runelore:rune-gamma": 2
+    },
+    "reagentnames": [
+      "runelore:item-rune-water",
+      "runelore:item-rune-earth",
+      "runelore:item-rune-gamma"
+    ],
+    "langCode": "growsaplingdsc",
+    "spelltype": "util",
+    "spelltier": 3,
+    "cooldownms": 120000
+  },
+    "imgpath": "growsapling"
+}

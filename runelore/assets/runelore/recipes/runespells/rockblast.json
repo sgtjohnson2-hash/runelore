@@ -1,0 +1,23 @@
+{
+    "code": "rockblast",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-earth": 16,
+      "runelore:rune-fire": 16,
+      "runelore:rune-rust": 8,
+      "runelore:rune-gamma": 4
+    },
+    "reagentnames": [
+      "runelore:item-rune-earth",
+      "runelore:item-rune-fire",
+      "runelore:item-rune-rust",
+      "runelore:item-rune-gamma"
+    ],
+    "langCode": "rockblastdsc",
+    "spelltype": "util",
+    "spelltier": 3,
+    "cooldownms": 120000
+  },
+    "imgpath": "rockblast"
+}

@@ -9,7 +9,7 @@
                 "build",
                 "-c",
                 "Debug",
-                "${workspaceFolder}/runestory/runestory.csproj"
+                "${workspaceFolder}/runelore/runelore.csproj"
             ],
             "problemMatcher": "$msCompile"
         },

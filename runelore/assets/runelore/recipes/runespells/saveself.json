@@ -1,0 +1,21 @@
+{
+    "code": "saveself",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-self": 1,
+      "runelore:rune-water": 16,
+      "runelore:rune-gamma": 2
+    },
+    "reagentnames": [
+      "runelore:item-rune-self",
+      "runelore:item-rune-water",
+      "runelore:item-rune-gamma"
+    ],
+    "langCode": "saveselfdsc",
+    "spelltype": "supp",
+    "spelltier": 3,
+    "cooldownms": 120000
+  },
+    "imgpath": "saveself"
+}

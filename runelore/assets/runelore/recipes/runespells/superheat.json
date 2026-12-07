@@ -1,0 +1,19 @@
+{
+    "code": "superheat",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-fire": 4,
+      "runelore:rune-alpha": 2
+    },
+    "reagentnames": [
+      "runelore:item-rune-fire",
+      "runelore:item-rune-alpha"
+    ],
+    "langCode": "superheatdsc",
+    "spelltype": "util",
+    "spelltier": 1,
+    "cooldownms": 15000
+  },
+    "imgpath": "superheat"
+}

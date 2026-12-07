@@ -1,0 +1,13 @@
+{
+    "code": "makerustrune-gear",
+    "enabled": true,
+    "attributes": {
+      "catalyst": { "runelore:rune-blank" : 8},
+        "reagents": {
+            "game:gear-rusty": 1
+        },
+        "outputs": {
+            "runelore:rune-rust": 8
+        }
+    }
+}

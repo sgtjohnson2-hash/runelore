@@ -1,0 +1,23 @@
+﻿{
+    "code": "groupheal",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-self": 4,
+      "runelore:rune-earth": 4,
+      "runelore:rune-water": 8,
+      "runelore:rune-beta": 2
+    },
+    "reagentnames": [
+      "runelore:item-rune-self",
+      "runelore:item-rune-earth",
+      "runelore:item-rune-water",
+      "runelore:item-rune-beta"
+    ],
+    "langCode": "grouphealdsc",
+    "spelltype": "supp",
+    "spelltier": 2,
+    "cooldownms": 60000
+  },
+    "imgpath": "groupheal"
+}

@@ -1,0 +1,21 @@
+﻿{
+    "code": "flowerfield",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-earth": 3,
+      "runelore:rune-water": 3,
+      "runelore:rune-beta": 2
+    },
+    "reagentnames": [
+      "runelore:item-rune-earth",
+      "runelore:item-rune-water",
+      "runelore:item-rune-beta"
+    ],
+    "langCode": "flowerfielddsc",
+    "spelltype": "util",
+    "spelltier": 2,
+    "cooldownms": 30000
+  },
+    "imgpath": "flowerfield"
+}

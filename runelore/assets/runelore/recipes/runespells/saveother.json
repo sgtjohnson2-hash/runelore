@@ -1,0 +1,21 @@
+{
+    "code": "saveother",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-air": 1,
+      "runelore:rune-water": 16,
+      "runelore:rune-gamma": 2
+    },
+    "reagentnames": [
+      "runelore:item-rune-air",
+      "runelore:item-rune-water",
+      "runelore:item-rune-gamma"
+    ],
+    "langCode": "saveotherdsc",
+    "spelltype": "supp",
+    "spelltier": 3,
+    "cooldownms": 80000
+  },
+    "imgpath": "saveother"
+}

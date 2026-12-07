@@ -1,0 +1,17 @@
+{
+    "code": "ignitespell",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-fire": 2
+    },
+    "reagentnames": [
+      "runelore:item-rune-fire"
+    ],
+    "langCode": "ignitespelldsc",
+    "spelltype": "util",
+    "spelltier": 1,
+    "cooldownms": 10000
+  },
+    "imgpath": "genericfire"
+}

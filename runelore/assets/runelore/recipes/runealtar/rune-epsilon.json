@@ -1,0 +1,41 @@
+﻿[
+    {
+        "code": "makeepsilonrune-electrum",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 4},
+            "reagents": {
+                "game:metalbit-electrum": 1
+            },
+            "outputs": {
+                "runelore:rune-epsilon": 4
+            }
+        }
+    },
+    {
+        "code": "makeepsilonrune-gold",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 4 },
+            "reagents": {
+                "game:nugget-nativegold": 1
+            },
+            "outputs": {
+                "runelore:rune-epsilon": 4
+            }
+        }
+    },
+    {
+        "code": "makeepsilonrune-silver",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 4 },
+            "reagents": {
+                "game:nugget-nativesilver": 1
+            },
+            "outputs": {
+                "runelore:rune-epsilon": 4
+            }
+        }
+    }
+]

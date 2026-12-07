@@ -1,0 +1,78 @@
+[
+ {
+  "code": "runelore-evocation",
+  "type": "Positive",
+  "attributes": {
+   "runeloreSchool-evocation": 0.25
+  }
+ },
+ {
+  "code": "runelore-restoration",
+  "type": "Positive",
+  "attributes": {
+   "runeloreSchool-restoration": 0.25,
+   "healingeffectivness": 0.15
+  }
+ },
+ {
+  "code": "runelore-nature",
+  "type": "Positive",
+  "attributes": {
+   "runeloreSchool-nature": 0.25,
+   "forageDropRate": 0.15
+  }
+ },
+ {
+  "code": "runelore-warding",
+  "type": "Positive",
+  "attributes": {
+   "runeloreSchool-abjuration": 0.2,
+   "runeloreSchool-enchantment": 0.2
+  }
+ },
+ {
+  "code": "runelore-making",
+  "type": "Positive",
+  "attributes": {
+   "runeloreSchool-transmutation": 0.2,
+   "runeloreSchool-conjuration": 0.2,
+   "oreDropRate": 0.1
+  }
+ },
+ {
+  "code": "runelore-sight",
+  "type": "Positive",
+  "attributes": {
+   "runeloreSchool-divination": 0.25,
+   "runeloreSchool-illusion": 0.25
+  }
+ },
+ {
+  "code": "runelore-deathcraft",
+  "type": "Positive",
+  "attributes": {
+   "runeloreSchool-necromancy": 0.3
+  }
+ },
+ {
+  "code": "runelore-quickcasting",
+  "type": "Positive",
+  "attributes": {
+   "magicCDTime": -0.1
+  }
+ },
+ {
+  "code": "runelore-bookish",
+  "type": "Negative",
+  "attributes": {
+   "meleeWeaponsDamage": -0.15
+  }
+ },
+ {
+  "code": "runelore-gravepallor",
+  "type": "Negative",
+  "attributes": {
+   "healingeffectivness": -0.2
+  }
+ }
+]

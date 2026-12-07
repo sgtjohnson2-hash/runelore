@@ -1,0 +1,309 @@
+[
+    {
+        "ingredientPattern": "WHE,ICI,FSA",
+        "ingredients": {
+            "H": {
+                "type": "item",
+                "code": "game:inkandquill",
+                "consume": false
+            },
+            "C": {
+                "type": "item",
+                "code": "game:paper-parchment"
+            },
+            "S": {
+                "type": "item",
+                "code": "runelore:rune-alpha",
+                "quantity": 8
+            },
+            "W": {
+                "type": "item",
+                "code": "runelore:rune-water",
+                "quantity": 4
+            },
+            "E": {
+                "type": "item",
+                "code": "runelore:rune-earth",
+                "quantity": 4
+            },
+            "F": {
+                "type": "item",
+                "code": "runelore:rune-fire",
+                "quantity": 4
+            },
+            "A": {
+                "type": "item",
+                "code": "runelore:rune-air",
+                "quantity": 4
+            },
+            "I": {
+                "type": "item",
+                "code": "runelore:rune-blank",
+                "quantity": 8
+            }
+        },
+        "width": 3,
+        "height": 3,
+        "output": {
+            "type": "item",
+            "code": "runelore:runemagicresearch-tier1-single",
+            "quantity": 1
+        }
+    },
+    {
+        "ingredientPattern": "WHE,ICI,FSA",
+        "ingredients": {
+            "H": {
+                "type": "item",
+                "code": "game:inkandquill",
+                "consume": false
+            },
+            "C": {
+                "type": "item",
+                "code": "runelore:runemagicresearch-tier1-single"
+            },
+            "S": {
+                "type": "item",
+                "code": "runelore:rune-beta",
+                "quantity": 8
+            },
+            "W": {
+                "type": "item",
+                "code": "runelore:rune-water",
+                "quantity": 4
+            },
+            "E": {
+                "type": "item",
+                "code": "runelore:rune-earth",
+                "quantity": 4
+            },
+            "F": {
+                "type": "item",
+                "code": "runelore:rune-fire",
+                "quantity": 4
+            },
+            "A": {
+                "type": "item",
+                "code": "runelore:rune-air",
+                "quantity": 4
+            },
+            "I": {
+                "type": "item",
+                "code": "runelore:rune-blank",
+                "quantity": 8
+            }
+        },
+        "width": 3,
+        "height": 3,
+        "output": {
+            "type": "item",
+            "code": "runelore:runemagicresearch-tier2-single",
+            "quantity": 1
+        }
+    },
+    {
+        "ingredientPattern": "WHE,ICI,FSA",
+        "ingredients": {
+            "H": {
+                "type": "item",
+                "code": "game:inkandquill",
+                "consume": false
+            },
+            "C": {
+                "type": "item",
+                "code": "game:paper-parchment"
+            },
+            "S": {
+                "type": "item",
+                "code": "runelore:rune-beta",
+                "quantity": 16
+            },
+            "W": {
+                "type": "item",
+                "code": "runelore:rune-water",
+                "quantity": 8
+            },
+            "E": {
+                "type": "item",
+                "code": "runelore:rune-earth",
+                "quantity": 8
+            },
+            "F": {
+                "type": "item",
+                "code": "runelore:rune-fire",
+                "quantity": 8
+            },
+            "A": {
+                "type": "item",
+                "code": "runelore:rune-air",
+                "quantity": 8
+            },
+            "I": {
+                "type": "item",
+                "code": "runelore:rune-blank",
+                "quantity": 16
+            }
+        },
+        "width": 3,
+        "height": 3,
+        "output": {
+            "type": "item",
+            "code": "runelore:runemagicresearch-tier2-single",
+            "quantity": 1
+        }
+    },
+    {
+        "ingredientPattern": "WHE,ICI,FSA",
+        "ingredients": {
+            "H": {
+                "type": "item",
+                "code": "game:inkandquill",
+                "consume": false
+            },
+            "C": {
+                "type": "item",
+                "code": "runelore:runemagicresearch-tier2-single"
+            },
+            "S": {
+                "type": "item",
+                "code": "runelore:rune-gamma",
+                "quantity": 16
+            },
+            "W": {
+                "type": "item",
+                "code": "runelore:rune-water",
+                "quantity": 12
+            },
+            "E": {
+                "type": "item",
+                "code": "runelore:rune-earth",
+                "quantity": 12
+            },
+            "F": {
+                "type": "item",
+                "code": "runelore:rune-fire",
+                "quantity": 12
+            },
+            "A": {
+                "type": "item",
+                "code": "runelore:rune-air",
+                "quantity": 12
+            },
+            "I": {
+                "type": "item",
+                "code": "game:rod-copper",
+                "quantity": 1
+            }
+        },
+        "width": 3,
+        "height": 3,
+        "output": {
+            "type": "item",
+            "code": "runelore:runemagicresearch-tier3-single",
+            "quantity": 1
+        }
+    },
+    {
+        "ingredientPattern": "WHE,ICI,FSA",
+        "ingredients": {
+            "H": {
+                "type": "item",
+                "code": "game:inkandquill",
+                "consume": false
+            },
+            "C": {
+                "type": "item",
+                "code": "runelore:runemagicresearch-tier3-single"
+            },
+            "S": {
+                "type": "item",
+                "code": "runelore:rune-delta",
+                "quantity": 16
+            },
+            "W": {
+                "type": "item",
+                "code": "runelore:rune-water",
+                "quantity": 16
+            },
+            "E": {
+                "type": "item",
+                "code": "runelore:rune-earth",
+                "quantity": 16
+            },
+            "F": {
+                "type": "item",
+                "code": "runelore:rune-fire",
+                "quantity": 16
+            },
+            "A": {
+                "type": "item",
+                "code": "runelore:rune-air",
+                "quantity": 16
+            },
+            "I": {
+                "type": "item",
+                "code": "game:rod-*",
+                "allowedVariants": [ "tinbronze", "bismuthbronze", "blackbronze" ],
+                "quantity": 1
+            }
+        },
+        "width": 3,
+        "height": 3,
+        "output": {
+            "type": "item",
+            "code": "runelore:runemagicresearch-tier4-single",
+            "quantity": 1
+        }
+    },
+    {
+        "ingredientPattern": "WHE,ICI,FSA",
+        "ingredients": {
+            "H": {
+                "type": "item",
+                "code": "game:inkandquill",
+                "consume": false
+            },
+            "C": {
+                "type": "item",
+                "code": "runelore:runemagicresearch-tier4-single"
+            },
+            "S": {
+                "type": "item",
+                "code": "runelore:rune-epsilon",
+                "quantity": 16
+            },
+            "W": {
+                "type": "item",
+                "code": "runelore:rune-water",
+                "quantity": 16
+            },
+            "E": {
+                "type": "item",
+                "code": "runelore:rune-earth",
+                "quantity": 16
+            },
+            "F": {
+                "type": "item",
+                "code": "runelore:rune-fire",
+                "quantity": 16
+            },
+            "A": {
+                "type": "item",
+                "code": "runelore:rune-air",
+                "quantity": 16
+            },
+            "I": {
+                "type": "item",
+                "code": "game:rod-electrum",
+                "quantity": 1
+            }
+        },
+        "width": 3,
+        "height": 3,
+        "output": {
+            "type": "item",
+            "code": "runelore:runemagicresearch-tier5-single",
+            "quantity": 1
+        }
+    }
+]

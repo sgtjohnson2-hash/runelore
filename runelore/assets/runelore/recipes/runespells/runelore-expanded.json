@@ -1,0 +1,1230 @@
+[
+  {
+    "code": "arcanemissile",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-balance": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-balance"
+      ],
+      "langCode": "arcanemissiledsc",
+      "spelltype": "dmg",
+      "spelltier": 1,
+      "cooldownms": 900,
+      "school": "evocation",
+      "entity": "gbolt-arcane",
+      "effect": {
+        "damage": 3.5,
+        "damageType": "PiercingAttack",
+        "speed": 0.8
+      }
+    },
+    "imgpath": "rl-arcanemissile"
+  },
+  {
+    "code": "frostlance",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-water": 4,
+        "runelore:rune-air": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-water",
+        "runelore:item-rune-air"
+      ],
+      "langCode": "frostlancedsc",
+      "spelltype": "dmg",
+      "spelltier": 2,
+      "cooldownms": 3000,
+      "school": "evocation",
+      "entity": "gbolt-frost",
+      "effect": {
+        "damage": 6,
+        "damageType": "Frost",
+        "applyEffect": {
+          "code": "chilled",
+          "seconds": 6,
+          "harmful": true,
+          "stats": {
+            "walkspeed": -0.35
+          }
+        }
+      }
+    },
+    "imgpath": "rl-frostlance"
+  },
+  {
+    "code": "chainlightning",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-air": 6,
+        "runelore:rune-fire": 3
+      },
+      "reagentnames": [
+        "runelore:item-rune-air",
+        "runelore:item-rune-fire"
+      ],
+      "langCode": "chainlightningdsc",
+      "spelltype": "dmg",
+      "spelltier": 3,
+      "cooldownms": 9000,
+      "school": "evocation",
+      "entity": "gbolt-storm",
+      "effect": {
+        "damage": 7,
+        "damageType": "Electricity",
+        "chain": 3,
+        "chainRange": 7,
+        "splashFactor": 0.7
+      }
+    },
+    "imgpath": "rl-chainlightning"
+  },
+  {
+    "code": "meteor",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-fire": 12,
+        "runelore:rune-earth": 8,
+        "runelore:rune-epsilon": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-fire",
+        "runelore:item-rune-earth",
+        "runelore:item-rune-epsilon"
+      ],
+      "langCode": "meteordsc",
+      "spelltype": "dmg",
+      "spelltier": 5,
+      "cooldownms": 60000,
+      "school": "evocation",
+      "entity": "gbolt-fire",
+      "effect": {
+        "damage": 14,
+        "damageType": "Fire",
+        "radius": 5,
+        "ignite": true,
+        "knockback": 1.2,
+        "speed": 0.45
+      }
+    },
+    "imgpath": "rl-meteor"
+  },
+  {
+    "code": "regeneration",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-water": 4,
+        "runelore:rune-self": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-water",
+        "runelore:item-rune-self"
+      ],
+      "langCode": "regenerationdsc",
+      "spelltype": "supp",
+      "spelltier": 2,
+      "cooldownms": 20000,
+      "school": "restoration",
+      "entity": "gaura",
+      "effect": {
+        "target": "alliesandself",
+        "radius": 6,
+        "applyEffect": {
+          "code": "regeneration",
+          "seconds": 20,
+          "dot": -0.6
+        }
+      }
+    },
+    "imgpath": "rl-regeneration"
+  },
+  {
+    "code": "cure",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-water": 2,
+        "runelore:rune-balance": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-water",
+        "runelore:item-rune-balance"
+      ],
+      "langCode": "curedsc",
+      "spelltype": "supp",
+      "spelltier": 2,
+      "cooldownms": 8000,
+      "school": "restoration",
+      "entity": "gaura",
+      "effect": {
+        "target": "alliesandself",
+        "radius": 4,
+        "cleanse": "harmful",
+        "heal": 2
+      }
+    },
+    "imgpath": "rl-cure"
+  },
+  {
+    "code": "purify",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-balance": 8,
+        "runelore:rune-soul": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-balance",
+        "runelore:item-rune-soul"
+      ],
+      "langCode": "purifydsc",
+      "spelltype": "supp",
+      "spelltier": 3,
+      "cooldownms": 300000,
+      "school": "restoration",
+      "entity": "gaura",
+      "effect": {
+        "target": "self",
+        "purifyTaint": 15
+      }
+    },
+    "imgpath": "rl-purify"
+  },
+  {
+    "code": "sanctuary",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-water": 8,
+        "runelore:rune-balance": 6,
+        "runelore:rune-gamma": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-water",
+        "runelore:item-rune-balance",
+        "runelore:item-rune-gamma"
+      ],
+      "langCode": "sanctuarydsc",
+      "spelltype": "supp",
+      "spelltier": 4,
+      "cooldownms": 90000,
+      "school": "restoration",
+      "entity": "gaura",
+      "effect": {
+        "target": "alliesandself",
+        "radius": 8,
+        "heal": 6,
+        "applyEffect": {
+          "code": "sanctuary",
+          "seconds": 30,
+          "shield": 6
+        }
+      }
+    },
+    "imgpath": "rl-sanctuary"
+  },
+  {
+    "code": "entangle",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-earth": 4,
+        "runelore:rune-alpha": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-earth",
+        "runelore:item-rune-alpha"
+      ],
+      "langCode": "entangledsc",
+      "spelltype": "dmg",
+      "spelltier": 2,
+      "cooldownms": 6000,
+      "school": "nature",
+      "entity": "gbolt-nature",
+      "effect": {
+        "damage": 2,
+        "damageType": "PiercingAttack",
+        "applyEffect": {
+          "code": "entangled",
+          "seconds": 5,
+          "harmful": true,
+          "stats": {
+            "walkspeed": -0.8
+          }
+        }
+      }
+    },
+    "imgpath": "rl-entangle"
+  },
+  {
+    "code": "barkskin",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-earth": 6,
+        "runelore:rune-alpha": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-earth",
+        "runelore:item-rune-alpha"
+      ],
+      "langCode": "barkskindsc",
+      "spelltype": "supp",
+      "spelltier": 2,
+      "cooldownms": 45000,
+      "school": "nature",
+      "entity": "gaura",
+      "effect": {
+        "target": "self",
+        "applyEffect": {
+          "code": "barkskin",
+          "seconds": 60,
+          "shield": 8
+        }
+      }
+    },
+    "imgpath": "rl-barkskin"
+  },
+  {
+    "code": "thornburst",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-earth": 8,
+        "runelore:rune-alpha": 4
+      },
+      "reagentnames": [
+        "runelore:item-rune-earth",
+        "runelore:item-rune-alpha"
+      ],
+      "langCode": "thornburstdsc",
+      "spelltype": "dmg",
+      "spelltier": 3,
+      "cooldownms": 15000,
+      "school": "nature",
+      "entity": "gaura",
+      "effect": {
+        "target": "enemies",
+        "radius": 5,
+        "damage": 5,
+        "damageType": "PiercingAttack"
+      }
+    },
+    "imgpath": "rl-thornburst"
+  },
+  {
+    "code": "ward",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-balance": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-balance"
+      ],
+      "langCode": "warddsc",
+      "spelltype": "supp",
+      "spelltier": 1,
+      "cooldownms": 10000,
+      "school": "abjuration",
+      "entity": "gaura",
+      "effect": {
+        "target": "self",
+        "applyEffect": {
+          "code": "ward",
+          "seconds": 30,
+          "shield": 4
+        }
+      }
+    },
+    "imgpath": "rl-ward"
+  },
+  {
+    "code": "fireward",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-water": 4,
+        "runelore:rune-fire": 2,
+        "runelore:rune-balance": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-water",
+        "runelore:item-rune-fire",
+        "runelore:item-rune-balance"
+      ],
+      "langCode": "firewarddsc",
+      "spelltype": "supp",
+      "spelltier": 2,
+      "cooldownms": 60000,
+      "school": "abjuration",
+      "entity": "gaura",
+      "effect": {
+        "target": "alliesandself",
+        "radius": 5,
+        "applyEffect": {
+          "code": "fireward",
+          "seconds": 120,
+          "shield": 12,
+          "shieldTypes": [
+            "Fire",
+            "Heat"
+          ]
+        }
+      }
+    },
+    "imgpath": "rl-fireward"
+  },
+  {
+    "code": "dispel",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-balance": 6,
+        "runelore:rune-delta": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-balance",
+        "runelore:item-rune-delta"
+      ],
+      "langCode": "dispeldsc",
+      "spelltype": "util",
+      "spelltier": 3,
+      "cooldownms": 30000,
+      "school": "abjuration",
+      "entity": "gaura",
+      "effect": {
+        "target": "all",
+        "radius": 8,
+        "cleanse": "all",
+        "dispelRisen": true
+      }
+    },
+    "imgpath": "rl-dispel"
+  },
+  {
+    "code": "runeshield",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-balance": 8,
+        "runelore:rune-gamma": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-balance",
+        "runelore:item-rune-gamma"
+      ],
+      "langCode": "runeshielddsc",
+      "spelltype": "supp",
+      "spelltier": 4,
+      "cooldownms": 90000,
+      "school": "abjuration",
+      "entity": "gaura",
+      "effect": {
+        "target": "alliesandself",
+        "radius": 6,
+        "applyEffect": {
+          "code": "runeshield",
+          "seconds": 45,
+          "shield": 10
+        }
+      }
+    },
+    "imgpath": "rl-runeshield"
+  },
+  {
+    "code": "haste",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-air": 4,
+        "runelore:rune-beta": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-air",
+        "runelore:item-rune-beta"
+      ],
+      "langCode": "hastedsc",
+      "spelltype": "supp",
+      "spelltier": 2,
+      "cooldownms": 60000,
+      "school": "enchantment",
+      "entity": "gaura",
+      "effect": {
+        "target": "alliesandself",
+        "radius": 4,
+        "applyEffect": {
+          "code": "haste",
+          "seconds": 60,
+          "stats": {
+            "walkspeed": 0.25
+          }
+        }
+      }
+    },
+    "imgpath": "rl-haste"
+  },
+  {
+    "code": "fortify",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-earth": 6,
+        "runelore:rune-self": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-earth",
+        "runelore:item-rune-self"
+      ],
+      "langCode": "fortifydsc",
+      "spelltype": "supp",
+      "spelltier": 3,
+      "cooldownms": 120000,
+      "school": "enchantment",
+      "entity": "gaura",
+      "effect": {
+        "target": "alliesandself",
+        "radius": 5,
+        "applyEffect": {
+          "code": "fortify",
+          "seconds": 120,
+          "stats": {
+            "maxhealthExtraPoints": 6
+          }
+        }
+      }
+    },
+    "imgpath": "rl-fortify"
+  },
+  {
+    "code": "weaken",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-rust": 2,
+        "runelore:rune-beta": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-rust",
+        "runelore:item-rune-beta"
+      ],
+      "langCode": "weakendsc",
+      "spelltype": "dmg",
+      "spelltier": 2,
+      "cooldownms": 12000,
+      "school": "enchantment",
+      "entity": "gbolt-arcane",
+      "effect": {
+        "damage": 1,
+        "applyEffect": {
+          "code": "weakened",
+          "seconds": 20,
+          "harmful": true,
+          "stats": {
+            "meleeWeaponsDamage": -0.3,
+            "rangedWeaponsDamage": -0.3
+          }
+        }
+      }
+    },
+    "imgpath": "rl-weaken"
+  },
+  {
+    "code": "steadyaim",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-air": 2,
+        "runelore:rune-alpha": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-air",
+        "runelore:item-rune-alpha"
+      ],
+      "langCode": "steadyaimdsc",
+      "spelltype": "supp",
+      "spelltier": 1,
+      "cooldownms": 60000,
+      "school": "enchantment",
+      "entity": "gaura",
+      "effect": {
+        "target": "self",
+        "applyEffect": {
+          "code": "steadyaim",
+          "seconds": 60,
+          "stats": {
+            "rangedWeaponsAcc": 0.3,
+            "rangedWeaponsSpeed": 0.2
+          }
+        }
+      }
+    },
+    "imgpath": "rl-steadyaim"
+  },
+  {
+    "code": "stoneskin",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-earth": 10,
+        "runelore:rune-delta": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-earth",
+        "runelore:item-rune-delta"
+      ],
+      "langCode": "stoneskindsc",
+      "spelltype": "supp",
+      "spelltier": 3,
+      "cooldownms": 90000,
+      "school": "transmutation",
+      "entity": "gaura",
+      "effect": {
+        "target": "self",
+        "applyEffect": {
+          "code": "stoneskin",
+          "seconds": 60,
+          "shield": 10,
+          "stats": {
+            "walkspeed": -0.15
+          }
+        }
+      }
+    },
+    "imgpath": "rl-stoneskin"
+  },
+  {
+    "code": "phasedoor",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-air": 4,
+        "runelore:rune-balance": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-air",
+        "runelore:item-rune-balance"
+      ],
+      "langCode": "phasedoordsc",
+      "spelltype": "util",
+      "spelltier": 2,
+      "cooldownms": 15000,
+      "school": "conjuration",
+      "entity": "gblink",
+      "effect": {
+        "distance": 8
+      }
+    },
+    "imgpath": "rl-phasedoor"
+  },
+  {
+    "code": "senselife",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-air": 1,
+        "runelore:rune-balance": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-air",
+        "runelore:item-rune-balance"
+      ],
+      "langCode": "senselifedsc",
+      "spelltype": "util",
+      "spelltier": 1,
+      "cooldownms": 10000,
+      "school": "divination",
+      "entity": "gscry",
+      "effect": {
+        "mode": "life",
+        "radius": 32
+      }
+    },
+    "imgpath": "rl-senselife"
+  },
+  {
+    "code": "earthsense",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-earth": 4,
+        "runelore:rune-balance": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-earth",
+        "runelore:item-rune-balance"
+      ],
+      "langCode": "earthsensedsc",
+      "spelltype": "util",
+      "spelltier": 2,
+      "cooldownms": 30000,
+      "school": "divination",
+      "entity": "gscry",
+      "effect": {
+        "mode": "ore",
+        "radius": 10
+      }
+    },
+    "imgpath": "rl-earthsense"
+  },
+  {
+    "code": "sensetaint",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-balance": 4,
+        "runelore:rune-soul": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-balance",
+        "runelore:item-rune-soul"
+      ],
+      "langCode": "sensetaintdsc",
+      "spelltype": "util",
+      "spelltier": 3,
+      "cooldownms": 60000,
+      "school": "divination",
+      "entity": "gscry",
+      "effect": {
+        "mode": "taint",
+        "radius": 48
+      }
+    },
+    "imgpath": "rl-sensetaint"
+  },
+  {
+    "code": "veil",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-air": 4,
+        "runelore:rune-beta": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-air",
+        "runelore:item-rune-beta"
+      ],
+      "langCode": "veildsc",
+      "spelltype": "supp",
+      "spelltier": 2,
+      "cooldownms": 90000,
+      "school": "illusion",
+      "entity": "gaura",
+      "effect": {
+        "target": "self",
+        "applyEffect": {
+          "code": "veil",
+          "seconds": 60,
+          "stats": {
+            "animalSeekingRange": -0.6
+          }
+        }
+      }
+    },
+    "imgpath": "rl-veil"
+  },
+  {
+    "code": "bewilder",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-air": 6,
+        "runelore:rune-beta": 4
+      },
+      "reagentnames": [
+        "runelore:item-rune-air",
+        "runelore:item-rune-beta"
+      ],
+      "langCode": "bewilderdsc",
+      "spelltype": "util",
+      "spelltier": 3,
+      "cooldownms": 30000,
+      "school": "illusion",
+      "entity": "gaura",
+      "effect": {
+        "target": "enemies",
+        "radius": 8,
+        "stopAi": true,
+        "applyEffect": {
+          "code": "bewildered",
+          "seconds": 6,
+          "harmful": true,
+          "stats": {
+            "walkspeed": -0.4
+          }
+        }
+      }
+    },
+    "imgpath": "rl-bewilder"
+  },
+  {
+    "code": "mirrorstep",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-air": 4,
+        "runelore:rune-beta": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-air",
+        "runelore:item-rune-beta"
+      ],
+      "langCode": "mirrorstepdsc",
+      "spelltype": "util",
+      "spelltier": 2,
+      "cooldownms": 12000,
+      "school": "illusion",
+      "entity": "gblink",
+      "effect": {
+        "distance": 10
+      }
+    },
+    "imgpath": "rl-mirrorstep"
+  },
+  {
+    "code": "drainlife",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-self": 1,
+        "runelore:rune-rust": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-self",
+        "runelore:item-rune-rust"
+      ],
+      "langCode": "drainlifedsc",
+      "spelltype": "dmg",
+      "spelltier": 1,
+      "cooldownms": 2000,
+      "school": "necromancy",
+      "entity": "gbolt-necro",
+      "effect": {
+        "damage": 3,
+        "damageType": "Poison",
+        "lifesteal": 0.5
+      }
+    },
+    "imgpath": "rl-drainlife"
+  },
+  {
+    "code": "bonespear",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-self": 3,
+        "runelore:rune-rust": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-self",
+        "runelore:item-rune-rust"
+      ],
+      "langCode": "bonespeardsc",
+      "spelltype": "dmg",
+      "spelltier": 2,
+      "cooldownms": 4000,
+      "school": "necromancy",
+      "entity": "gbolt-necro",
+      "effect": {
+        "damage": 7,
+        "damageType": "PiercingAttack",
+        "knockback": 0.6
+      }
+    },
+    "imgpath": "rl-bonespear"
+  },
+  {
+    "code": "wither",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-rust": 3,
+        "runelore:rune-self": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-rust",
+        "runelore:item-rune-self"
+      ],
+      "langCode": "witherdsc",
+      "spelltype": "dmg",
+      "spelltier": 2,
+      "cooldownms": 9000,
+      "school": "necromancy",
+      "entity": "gbolt-necro",
+      "effect": {
+        "damage": 1,
+        "damageType": "Poison",
+        "applyEffect": {
+          "code": "withered",
+          "seconds": 10,
+          "dot": 0.8,
+          "dotType": "Poison",
+          "stats": {
+            "walkspeed": -0.2
+          }
+        }
+      }
+    },
+    "imgpath": "rl-wither"
+  },
+  {
+    "code": "raisedead",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-soul": 1,
+        "runelore:rune-self": 4
+      },
+      "reagentnames": [
+        "runelore:item-rune-soul",
+        "runelore:item-rune-self"
+      ],
+      "langCode": "raisedeaddsc",
+      "spelltype": "util",
+      "spelltier": 3,
+      "cooldownms": 30000,
+      "school": "necromancy",
+      "entity": "graise",
+      "effect": {
+        "count": 1,
+        "requireCorpse": true,
+        "radius": 8,
+        "health": 1
+      }
+    },
+    "imgpath": "rl-raisedead"
+  },
+  {
+    "code": "corpseburst",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-rust": 4,
+        "runelore:rune-fire": 2,
+        "runelore:rune-self": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-rust",
+        "runelore:item-rune-fire",
+        "runelore:item-rune-self"
+      ],
+      "langCode": "corpseburstdsc",
+      "spelltype": "dmg",
+      "spelltier": 3,
+      "cooldownms": 15000,
+      "school": "necromancy",
+      "entity": "gcorpseburst",
+      "effect": {
+        "radius": 10,
+        "burstRadius": 3,
+        "damage": 6,
+        "maxCorpses": 4
+      }
+    },
+    "imgpath": "rl-corpseburst"
+  },
+  {
+    "code": "bonearmor",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-self": 6
+      },
+      "reagentnames": [
+        "runelore:item-rune-self"
+      ],
+      "langCode": "bonearmordsc",
+      "spelltype": "supp",
+      "spelltier": 2,
+      "cooldownms": 60000,
+      "school": "necromancy",
+      "entity": "gaura",
+      "effect": {
+        "target": "self",
+        "applyEffect": {
+          "code": "bonearmor",
+          "seconds": 90,
+          "shield": 7
+        }
+      }
+    },
+    "imgpath": "rl-bonearmor"
+  },
+  {
+    "code": "soulharvest",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-soul": 1,
+        "runelore:rune-rust": 6,
+        "runelore:rune-self": 4
+      },
+      "reagentnames": [
+        "runelore:item-rune-soul",
+        "runelore:item-rune-rust",
+        "runelore:item-rune-self"
+      ],
+      "langCode": "soulharvestdsc",
+      "spelltype": "dmg",
+      "spelltier": 4,
+      "cooldownms": 45000,
+      "school": "necromancy",
+      "entity": "gaura",
+      "effect": {
+        "target": "enemies",
+        "radius": 6,
+        "damage": 4,
+        "damageType": "Poison",
+        "drainHeal": 2
+      }
+    },
+    "imgpath": "rl-soulharvest"
+  },
+  {
+    "code": "plaguecloud",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-rust": 8,
+        "runelore:rune-earth": 4,
+        "runelore:rune-soul": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-rust",
+        "runelore:item-rune-earth",
+        "runelore:item-rune-soul"
+      ],
+      "langCode": "plagueclouddsc",
+      "spelltype": "dmg",
+      "spelltier": 4,
+      "cooldownms": 60000,
+      "school": "necromancy",
+      "entity": "gaura",
+      "effect": {
+        "target": "enemies",
+        "radius": 7,
+        "applyEffect": {
+          "code": "plague",
+          "seconds": 15,
+          "dot": 1.0,
+          "dotType": "Poison"
+        }
+      }
+    },
+    "imgpath": "rl-plaguecloud"
+  },
+  {
+    "code": "soulrend",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-soul": 3,
+        "runelore:rune-epsilon": 2
+      },
+      "reagentnames": [
+        "runelore:item-rune-soul",
+        "runelore:item-rune-epsilon"
+      ],
+      "langCode": "soulrenddsc",
+      "spelltype": "dmg",
+      "spelltier": 5,
+      "cooldownms": 60000,
+      "school": "necromancy",
+      "entity": "gbolt-void",
+      "effect": {
+        "damage": 16,
+        "damageType": "Injury",
+        "lifesteal": 0.8
+      },
+      "forbidden": true,
+      "taintPerCast": 4
+    },
+    "imgpath": "rl-soulrend"
+  },
+  {
+    "code": "raisehorde",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-soul": 4,
+        "runelore:rune-self": 12
+      },
+      "reagentnames": [
+        "runelore:item-rune-soul",
+        "runelore:item-rune-self"
+      ],
+      "langCode": "raisehordedsc",
+      "spelltype": "util",
+      "spelltier": 5,
+      "cooldownms": 300000,
+      "school": "necromancy",
+      "entity": "graise",
+      "effect": {
+        "count": 3,
+        "requireCorpse": false,
+        "health": 1.5
+      },
+      "forbidden": true,
+      "taintPerCast": 8
+    },
+    "imgpath": "rl-raisehorde"
+  },
+  {
+    "code": "deathsdoor",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-soul": 2,
+        "runelore:rune-epsilon": 2,
+        "runelore:rune-balance": 8
+      },
+      "reagentnames": [
+        "runelore:item-rune-soul",
+        "runelore:item-rune-epsilon",
+        "runelore:item-rune-balance"
+      ],
+      "langCode": "deathsdoordsc",
+      "spelltype": "supp",
+      "spelltier": 5,
+      "cooldownms": 1200000,
+      "school": "abjuration",
+      "entity": "gaura",
+      "effect": {
+        "target": "self",
+        "applyEffect": {
+          "code": "deathsdoor",
+          "seconds": 600,
+          "deathWard": true
+        }
+      },
+      "forbidden": true,
+      "taintPerCast": 6
+    },
+    "imgpath": "rl-deathsdoor"
+  },
+  {
+    "code": "bloodpact",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-soul": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-soul"
+      ],
+      "langCode": "bloodpactdsc",
+      "spelltype": "supp",
+      "spelltier": 4,
+      "cooldownms": 600000,
+      "school": "necromancy",
+      "entity": "gaura",
+      "effect": {
+        "target": "self",
+        "applyEffect": {
+          "code": "bloodpact",
+          "seconds": 300,
+          "bloodPact": true
+        }
+      },
+      "forbidden": true,
+      "taintPerCast": 5
+    },
+    "imgpath": "rl-bloodpact"
+  },
+  {
+    "code": "voidstep",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-soul": 1,
+        "runelore:rune-epsilon": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-soul",
+        "runelore:item-rune-epsilon"
+      ],
+      "langCode": "voidstepdsc",
+      "spelltype": "util",
+      "spelltier": 4,
+      "cooldownms": 60000,
+      "school": "conjuration",
+      "entity": "gblink",
+      "effect": {
+        "distance": 28
+      },
+      "forbidden": true,
+      "taintPerCast": 3
+    },
+    "imgpath": "rl-voidstep"
+  },
+  {
+    "code": "witherblight",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-soul": 3,
+        "runelore:rune-rust": 12
+      },
+      "reagentnames": [
+        "runelore:item-rune-soul",
+        "runelore:item-rune-rust"
+      ],
+      "langCode": "witherblightdsc",
+      "spelltype": "dmg",
+      "spelltier": 5,
+      "cooldownms": 300000,
+      "school": "necromancy",
+      "entity": "gaura",
+      "effect": {
+        "target": "enemies",
+        "radius": 12,
+        "applyEffect": {
+          "code": "blight",
+          "seconds": 20,
+          "dot": 2.0,
+          "dotType": "Poison",
+          "stats": {
+            "walkspeed": -0.3
+          }
+        }
+      },
+      "forbidden": true,
+      "taintPerCast": 8
+    },
+    "imgpath": "rl-witherblight"
+  },
+  {
+    "code": "voidgaze",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-soul": 1,
+        "runelore:rune-epsilon": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-soul",
+        "runelore:item-rune-epsilon"
+      ],
+      "langCode": "voidgazedsc",
+      "spelltype": "util",
+      "spelltier": 4,
+      "cooldownms": 120000,
+      "school": "divination",
+      "entity": "gscry",
+      "effect": {
+        "mode": "life",
+        "radius": 96
+      },
+      "forbidden": true,
+      "taintPerCast": 2
+    },
+    "imgpath": "rl-voidgaze"
+  }
+]

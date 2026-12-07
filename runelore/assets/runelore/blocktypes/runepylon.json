@@ -1,0 +1,74 @@
+{
+    "code": "runepylon",
+  "entityclassByType": {
+    "*-fertile": "runepylonfertilebe",
+    "*-temporal": "runepylontemporalbe",
+    "*-rushing": "runepylonrushingbe",
+    "*-regen": "runepylonregenbe"
+  },
+    "entitybehaviors": [
+        { "name": "runepylonrenderer" }
+    ],
+    "attributes": {
+        "shape": {
+            "format": "obj",
+            "base": "runelore:blocks/runepylon"
+        },
+        "shapepath": "runelore:shapes/blocks/runepylon.obj"
+    },
+    "variantgroups": [
+        {
+            "code": "type",
+            "states": [ "inactive", "fertile", "temporal", "rushing", "regen" ]
+        }
+    ],
+    "blockmaterial": "Stone",
+    "shape": { "base": "runelore:blocks/runepylon" },
+    "textures": {
+        "obj": { "base": "game:block/stone/rock/basalt1" },
+        "runepylonem": { "base": "blocks/runepylonem" }
+    },
+    "resistance": 2.5,
+    "requiredminingtier": 0,
+    "materialDensity": 700,
+    "drawType": "Empty",
+    "renderpass": "Transparent",
+    "lightHSV": [ 32, 6, 4 ],
+    "lightAbsorption": 0,
+    "sideOpaque": {
+        "all": false
+    },
+    "sideSolid": {
+        "all": false
+    },
+    "collisionSelectionBoxes": [
+        {
+            "x1": 0.2,
+            "y1": 0,
+            "z1": 0.2,
+            "x2": 0.8,
+            "y2": 1,
+            "z2": 0.8
+        }
+    ],
+    "creativeinventory": {
+        "general": [ "*" ],
+        "runeloretab": [ "*" ]
+    },
+    "tpHandTransform": {
+        "translation": {
+            "x": -1.3,
+            "y": -1,
+            "z": -0.9
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": -50
+        },
+        "scale": 0.55
+    },
+    "guiTransform": {
+        "scale": 2
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "code": "goodberry",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-water": 24,
+      "runelore:rune-earth": 24,
+      "runelore:rune-epsilon": 8
+    },
+    "reagentnames": [
+      "runelore:item-rune-water",
+      "runelore:item-rune-earth",
+      "runelore:item-rune-epsilon"
+    ],
+    "langCode": "goodberrydsc",
+    "spelltype": "util",
+    "spelltier": 5,
+    "cooldownms": 480000
+  },
+    "imgpath": "goodberry"
+}

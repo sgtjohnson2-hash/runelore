@@ -1,0 +1,15 @@
+[
+    {
+        "code": "makedeltarune-copnick",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 4 },
+            "reagents": {
+                "game:metalbit-cupronickel": 1
+            },
+            "outputs": {
+                "runelore:rune-delta": 4
+            }
+        }
+    }
+]

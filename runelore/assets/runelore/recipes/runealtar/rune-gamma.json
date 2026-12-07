@@ -1,0 +1,41 @@
+﻿[
+    {
+        "code": "makegammarune-native",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 4},
+            "reagents": {
+                "game:nugget-nativecopper": 1
+            },
+            "outputs": {
+                "runelore:rune-gamma": 4
+            }
+        }
+    },
+    {
+        "code": "makegammarune-mal",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 4 },
+            "reagents": {
+                "game:nugget-malachite": 1
+            },
+            "outputs": {
+                "runelore:rune-gamma": 4
+            }
+        }
+    },
+    {
+        "code": "makegammarune-cop",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 4 },
+            "reagents": {
+                "game:metalbit-copper": 1
+            },
+            "outputs": {
+                "runelore:rune-gamma": 4
+            }
+        }
+    }
+]

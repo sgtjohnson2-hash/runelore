@@ -1,0 +1,15 @@
+[
+    {
+        "code": "makealpharune-stick",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 2 },
+            "reagents": {
+                "game:stick": 1
+            },
+            "outputs": {
+                "runelore:rune-alpha": 2
+            }
+        }
+    }
+]

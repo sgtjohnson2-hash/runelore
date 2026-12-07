@@ -1,0 +1,19 @@
+{
+    "code": "windfeet",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-air": 4,
+      "runelore:rune-beta": 1
+    },
+    "reagentnames": [
+      "runelore:item-rune-air",
+      "runelore:item-rune-beta"
+    ],
+    "langCode": "windfeetdsc",
+    "spelltype": "supp",
+    "spelltier": 2,
+    "cooldownms": 50000
+  },
+    "imgpath": "windfeet"
+}

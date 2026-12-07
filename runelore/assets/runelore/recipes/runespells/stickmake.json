@@ -1,0 +1,17 @@
+{
+    "code": "makestick",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-air": 1
+    },
+    "reagentnames": [
+      "runelore:item-rune-air"
+    ],
+    "langCode": "makestickdsc",
+    "spelltype": "util",
+    "spelltier": 1,
+    "cooldownms": 3000
+  },
+    "imgpath": "genericair"
+}

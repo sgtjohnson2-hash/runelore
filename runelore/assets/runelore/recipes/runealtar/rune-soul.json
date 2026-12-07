@@ -1,0 +1,13 @@
+{
+    "code": "makesoulrune-tempgear",
+    "enabled": true,
+    "attributes": {
+      "catalyst": { "runelore:rune-blank": 16 },
+        "reagents": {
+            "game:gear-temporal": 1
+        },
+        "outputs": {
+            "runelore:rune-soul": 16
+        }
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "code": "fertilizespell",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-earth": 4,
+      "runelore:rune-balance": 4,
+      "runelore:rune-beta": 2
+    },
+    "reagentnames": [
+      "runelore:item-rune-earth",
+      "runelore:item-rune-balance",
+      "runelore:item-rune-beta"
+    ],
+    "langCode": "fertilizespelldsc",
+    "spelltype": "util",
+    "spelltier": 2,
+    "cooldownms": 20000
+  },
+    "imgpath": "genericearth"
+}

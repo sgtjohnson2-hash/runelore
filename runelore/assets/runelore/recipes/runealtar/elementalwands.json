@@ -1,0 +1,54 @@
+[
+  {
+    "code": "makewaterwand",
+    "enabled": true,
+    "attributes": {
+      "catalyst": { "runelore:rune-water": 256 },
+      "reagents": {
+        "runelore:runewand-scholar": 1
+      },
+      "outputs": {
+        "runelore:runewand-water": 1
+      }
+    }
+  },
+  {
+    "code": "makefirewand",
+    "enabled": true,
+    "attributes": {
+      "catalyst": { "runelore:rune-fire": 256 },
+      "reagents": {
+        "runelore:runewand-scholar": 1
+      },
+      "outputs": {
+        "runelore:runewand-fire": 1
+      }
+    }
+  },
+  {
+    "code": "makeairwand",
+    "enabled": true,
+    "attributes": {
+      "catalyst": { "runelore:rune-air": 256 },
+      "reagents": {
+        "runelore:runewand-scholar": 1
+      },
+      "outputs": {
+        "runelore:runewand-air": 1
+      }
+    }
+  },
+  {
+    "code": "makeearthwand",
+    "enabled": true,
+    "attributes": {
+      "catalyst": { "runelore:rune-earth": 256 },
+      "reagents": {
+        "runelore:runewand-scholar": 1
+      },
+      "outputs": {
+        "runelore:runewand-earth": 1
+      }
+    }
+  }
+]
