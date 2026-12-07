@@ -206,6 +206,42 @@ namespace runelore
                 break; //We've done enough for one craft...
             }
         }
+        /// <summary>For NPCs: lay blank runes (or any catalyst) on the altar from a slot. Returns how many went on.</summary>
+        public int AddCatalyst(ItemSlot from, int count)
+        {
+            if (from?.Itemstack == null || count <= 0) return 0;
+            if (Contents != null && Contents.Collectible != from.Itemstack.Collectible) return 0;
+            var taken = from.TakeOut(Math.Min(count, from.StackSize));
+            from.MarkDirty();
+            if (Contents == null) Contents = taken;
+            else Contents.StackSize += taken.StackSize;
+            MarkDirty();
+            return taken.StackSize;
+        }
+
+        /// <summary>For NPCs: take back what lies on the altar.</summary>
+        public ItemStack? TakeContents()
+        {
+            var c = Contents;
+            Contents = null;
+            MarkDirty();
+            return c;
+        }
+
+        /// <summary>
+        /// For NPCs: work the altar the way a player does (shift-use with a rune wand): the crafter must carry a wand,
+        /// the catalyst must be on the altar and the reagents lying on the ground beside it. Outputs drop on top.
+        /// </summary>
+        public bool CraftFor(EntityAgent crafter)
+        {
+            if (Api.Side != EnumAppSide.Server || Contents == null) return false;
+            bool wand = RuneloreApi.CasterSlots(crafter).Any(s => s?.Itemstack?.Collectible?.Code?.Path?.StartsWith("runewand-") == true);
+            if (!wand) return false;
+            int before = Contents.StackSize;
+            DoRuneCraft(Api.World, null!);
+            return Contents == null || Contents.StackSize < before;
+        }
+
         public bool OnInteract(IWorldAccessor world,IPlayer ply)
         {
             if(ply.Entity.Controls.ShiftKey)
