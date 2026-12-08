@@ -1,0 +1,19 @@
+{
+    "code": "desecrate",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-rust": 4,
+      "runelore:rune-beta": 4
+    },
+    "reagentnames": [
+      "runelore:item-rune-rust",
+      "runelore:item-rune-beta"
+    ],
+    "langCode": "desecratedsc",
+    "spelltype": "util",
+    "spelltier": 2,
+    "cooldownms": 90000
+  },
+    "imgpath": "desecrate"
+}

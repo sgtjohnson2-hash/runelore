@@ -1,0 +1,181 @@
+{
+ "code": "risen",
+ "class": "EntityAgent",
+ "weight": 70,
+ "canClimb": true,
+ "hitboxSize": {
+  "x": 0.6,
+  "y": 1.6
+ },
+ "deadHitboxSize": {
+  "x": 0.9,
+  "y": 0.4
+ },
+ "eyeHeight": 1.4,
+ "attributes": {
+  "killedByInfoText": "runelore:killedby-risen"
+ },
+ "drops": [
+  {
+   "type": "item",
+   "code": "game:bone",
+   "quantity": {
+    "avg": 1.5,
+    "var": 1
+   }
+  }
+ ],
+ "client": {
+  "renderer": "Shape",
+  "shape": {
+   "base": "runelore:entity/risen"
+  },
+  "texture": {
+   "base": "runelore:entity/risen/risen"
+  },
+  "behaviors": [
+   {
+    "code": "repulseagents"
+   },
+   {
+    "code": "controlledphysics",
+    "stepHeight": 1.1251
+   },
+   {
+    "code": "floatupwhenstuck",
+    "onlyWhenDead": true
+   },
+   {
+    "code": "interpolateposition"
+   }
+  ],
+  "animations": [
+   {
+    "code": "hurt",
+    "animation": "hurt",
+    "animationSpeed": 2,
+    "weight": 10,
+    "blendMode": "AddAverage"
+   },
+   {
+    "code": "die",
+    "animation": "die",
+    "animationSpeed": 1,
+    "weight": 10,
+    "blendMode": "Average",
+    "triggeredBy": {
+     "onControls": [
+      "dead"
+     ]
+    }
+   },
+   {
+    "code": "idle",
+    "animation": "idle",
+    "blendMode": "AddAverage",
+    "easeOutSpeed": 4,
+    "triggeredBy": {
+     "defaultAnim": true
+    }
+   },
+   {
+    "code": "walk",
+    "animation": "walk",
+    "blendMode": "Average",
+    "easeOutSpeed": 4,
+    "triggeredBy": {
+     "onControls": [
+      "move"
+     ]
+    }
+   },
+   {
+    "code": "attack",
+    "animation": "attack",
+    "animationSpeed": 1.4,
+    "blendMode": "Average",
+    "weight": 10
+   }
+  ]
+ },
+ "server": {
+  "behaviors": [
+   {
+    "code": "repulseagents"
+   },
+   {
+    "code": "controlledphysics",
+    "stepHeight": 1.1251
+   },
+   {
+    "code": "health",
+    "currenthealth": 18,
+    "maxhealth": 18
+   },
+   {
+    "code": "deaddecay",
+    "hoursToDecay": 0.25
+   },
+   {
+    "code": "floatupwhenstuck",
+    "onlyWhenDead": true
+   },
+   {
+    "code": "runelorerisen"
+   },
+   {
+    "code": "taskai",
+    "aitasks": [
+     {
+      "code": "runelore-risenserve",
+      "priority": 1.6,
+      "damage": 4,
+      "movespeed": 0.032,
+      "reach": 2.2,
+      "hostileCodes": [
+       "game:drifter-*",
+       "game:wolf-*",
+       "game:bear-*",
+       "game:locust-*",
+       "game:bell-*",
+       "game:shiver-*",
+       "game:bowtorn-*",
+       "game:hyena-*",
+       "game:eidolon-*",
+       "game:erel-*",
+       "murmur:*",
+       "fantasycreatures:*",
+       "*:ork-*",
+       "*:*goblin*"
+      ]
+     },
+     {
+      "code": "getoutofwater",
+      "priority": 1.4,
+      "movespeed": 0.015,
+      "animation": "walk"
+     },
+     {
+      "code": "idle",
+      "priority": 0.9,
+      "minduration": 2000,
+      "maxduration": 5000,
+      "mincooldown": 2000,
+      "maxcooldown": 6000,
+      "animation": "idle"
+     },
+     {
+      "code": "lookaround",
+      "priority": 0.5
+     }
+    ]
+   }
+  ]
+ },
+ "sounds": {
+  "hurt": "game:creature/drifter-hurt",
+  "death": "game:creature/drifter-death",
+  "idle": "game:creature/drifter-idle"
+ },
+ "idleSoundChance": 0.01
+}

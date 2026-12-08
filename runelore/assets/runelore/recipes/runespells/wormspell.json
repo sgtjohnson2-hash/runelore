@@ -1,0 +1,19 @@
+{
+    "code": "wormspell",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-earth": 4,
+      "runelore:rune-alpha": 1
+    },
+    "reagentnames": [
+      "runelore:item-rune-earth",
+      "runelore:item-rune-alpha"
+    ],
+    "langCode": "wormspelldsc",
+    "spelltype": "supp",
+    "spelltier": 1,
+    "cooldownms": 30000
+  },
+    "imgpath": "wormspell"
+}

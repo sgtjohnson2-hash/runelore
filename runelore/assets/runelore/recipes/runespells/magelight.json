@@ -1,0 +1,21 @@
+{
+    "code": "magelight",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-fire": 2,
+      "runelore:rune-air": 2,
+      "runelore:rune-alpha": 1
+    },
+    "reagentnames": [
+      "runelore:item-rune-fire",
+      "runelore:item-rune-air",
+      "runelore:item-rune-alpha"
+    ],
+    "langCode": "magelightdsc",
+    "spelltype": "util",
+    "spelltier": 1,
+    "cooldownms": 20000
+  },
+    "imgpath": "magelight"
+}

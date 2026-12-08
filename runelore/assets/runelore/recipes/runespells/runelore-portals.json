@@ -1,0 +1,87 @@
+[
+  {
+    "code": "attune",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-balance": 1,
+        "runelore:rune-earth": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-balance",
+        "runelore:item-rune-earth"
+      ],
+      "langCode": "attunedsc",
+      "spelltype": "util",
+      "spelltier": 1,
+      "cooldownms": 5000,
+      "school": "conjuration",
+      "entity": "gattune"
+    },
+    "imgpath": "rl-phasedoor"
+  },
+  {
+    "code": "teleport",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-air": 6,
+        "runelore:rune-balance": 4,
+        "runelore:rune-epsilon": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-air",
+        "runelore:item-rune-balance",
+        "runelore:item-rune-epsilon"
+      ],
+      "langCode": "teleportdsc",
+      "spelltype": "util",
+      "spelltier": 2,
+      "cooldownms": 120000,
+      "school": "conjuration",
+      "entity": "gteleport"
+    },
+    "imgpath": "rl-phasedoor"
+  },
+  {
+    "code": "portal",
+    "enabled": true,
+    "attributes": {
+      "reagents": {
+        "runelore:rune-air": 8,
+        "runelore:rune-balance": 6,
+        "runelore:rune-epsilon": 1
+      },
+      "reagentnames": [
+        "runelore:item-rune-air",
+        "runelore:item-rune-balance",
+        "runelore:item-rune-epsilon"
+      ],
+      "langCode": "portaldsc",
+      "spelltype": "util",
+      "spelltier": 3,
+      "cooldownms": 60000,
+      "school": "conjuration",
+      "entity": "gportal",
+      "effect": {
+        "lifetime": 300
+      }
+    },
+    "imgpath": "rl-phasedoor"
+  },
+  {
+    "code": "closeportal",
+    "enabled": true,
+    "attributes": {
+      "reagents": {},
+      "reagentnames": [],
+      "langCode": "closeportaldsc",
+      "spelltype": "util",
+      "spelltier": 1,
+      "cooldownms": 1000,
+      "school": "conjuration",
+      "entity": "gcloseportal"
+    },
+    "imgpath": "rl-phasedoor"
+  }
+]

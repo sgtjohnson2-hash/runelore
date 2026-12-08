@@ -1,0 +1,28 @@
+[
+    {
+        "code": "makebodyrune-bone",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 4},
+            "reagents": {
+                "game:bone": 1
+            },
+            "outputs": {
+                "runelore:rune-self": 4
+            }
+        }
+    },
+    {
+        "code": "makebodyrune-bonemeal",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 4 },
+            "reagents": {
+                "game:bonemeal": 1
+            },
+            "outputs": {
+                "runelore:rune-self": 4
+            }
+        }
+    }
+]

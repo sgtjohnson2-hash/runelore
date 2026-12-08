@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modid": "runelore",
+  "name": "Runelore",
+  "authors": [ "Len Kagamine (RuneStory)", "sgtjohnson2-hash" ],
+  "description": "Rune magic for Vintage Story 1.22: ten schools, seven mage classes, necromancy and risen servants, forbidden tomes and taint. Built on RuneStory by Len Kagamine (MIT).",
+  "version": "2.0.0",
+  "side": "Universal",
+  "dependencies": {
+    "game": "1.22.7"
+  }
+}

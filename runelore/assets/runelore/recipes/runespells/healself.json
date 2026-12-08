@@ -1,0 +1,21 @@
+{
+    "code": "healself",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-self": 1,
+      "runelore:rune-water": 6,
+      "runelore:rune-alpha": 1
+    },
+    "reagentnames": [
+      "runelore:item-rune-self",
+      "runelore:item-rune-water",
+      "runelore:item-rune-alpha"
+    ],
+    "langCode": "healselfdsc",
+    "spelltype": "supp",
+    "spelltier": 1,
+    "cooldownms": 60000
+  },
+    "imgpath": "selfheal"
+}

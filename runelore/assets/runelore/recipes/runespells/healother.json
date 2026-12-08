@@ -1,0 +1,21 @@
+{
+    "code": "healother",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-air": 2,
+      "runelore:rune-water": 6,
+      "runelore:rune-alpha": 1
+    },
+    "reagentnames": [
+      "runelore:item-rune-air",
+      "runelore:item-rune-water",
+      "runelore:item-rune-alpha"
+    ],
+    "langCode": "healotherdsc",
+    "spelltype": "supp",
+    "spelltier": 1,
+    "cooldownms": 40000
+  },
+    "imgpath": "healother"
+}

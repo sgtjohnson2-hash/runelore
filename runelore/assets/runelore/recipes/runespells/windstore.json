@@ -1,0 +1,21 @@
+{
+    "code": "windstore",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-air": 8,
+      "runelore:rune-soul": 2,
+      "runelore:rune-delta": 4
+    },
+    "reagentnames": [
+      "runelore:item-rune-air",
+      "runelore:item-rune-soul",
+      "runelore:item-rune-delta"
+    ],
+    "langCode": "windstoredsc",
+    "spelltype": "util",
+    "spelltier": 4,
+    "cooldownms": 600000
+  },
+    "imgpath": "windstore"
+}

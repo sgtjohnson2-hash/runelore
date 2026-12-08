@@ -1,0 +1,102 @@
+[
+    {
+        "ingredientPattern": "C,S",
+        "ingredients": {
+            "C": {
+                "type": "item",
+                "code": "runelore:rune-blank",
+                    "quantity": 8
+            },
+            "S": {
+                "type": "item",
+                "code": "game:stick"
+            }
+        },
+        "width": 1,
+        "height": 2,
+        "output": {
+            "type": "item",
+            "code": "runelore:runewand-primitive"
+        }
+    },
+    {
+        "ingredientPattern": "C,S",
+        "ingredients": {
+            "C": {
+                "type": "item",
+                "code": "runelore:rune-beta",
+                "quantity": 16
+            },
+            "S": {
+                "type": "item",
+                "code": "runelore:runewand-primitive"
+            }
+        },
+        "width": 1,
+        "height": 2,
+        "output": {
+            "type": "item",
+            "code": "runelore:runewand-basic"
+        }
+    },
+    {
+        "ingredientPattern": "C,S",
+        "ingredients": {
+            "C": {
+                "type": "item",
+                "code": "runelore:rune-gamma",
+                "quantity": 16
+            },
+            "S": {
+                "type": "item",
+                "code": "runelore:runewand-basic"
+            }
+        },
+        "width": 1,
+        "height": 2,
+        "output": {
+            "type": "item",
+            "code": "runelore:runewand-standard"
+        }
+    },
+    {
+        "ingredientPattern": "C,S,C",
+        "ingredients": {
+            "C": {
+                "type": "item",
+                "code": "runelore:rune-delta",
+                "quantity": 16
+            },
+            "S": {
+                "type": "item",
+                "code": "runelore:runewand-standard"
+            }
+        },
+        "width": 1,
+        "height": 3,
+        "output": {
+            "type": "item",
+            "code": "runelore:runewand-scholar"
+        }
+    },
+    {
+        "ingredientPattern": "C,S,C",
+        "ingredients": {
+            "C": {
+                "type": "item",
+                "code": "runelore:rune-epsilon",
+                "quantity": 16
+            },
+            "S": {
+                "type": "item",
+                "code": "runelore:runewand-scholar"
+            }
+        },
+        "width": 1,
+        "height": 3,
+        "output": {
+            "type": "item",
+            "code": "runelore:runewand-master"
+        }
+    }
+]

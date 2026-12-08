@@ -1,0 +1,108 @@
+{
+ "code": "forbiddentome",
+ "class": "runeloreforbiddentome",
+ "variantgroups": [
+  {
+   "code": "secret",
+   "states": [
+    "soulrend",
+    "raisehorde",
+    "deathsdoor",
+    "bloodpact",
+    "voidstep",
+    "witherblight",
+    "voidgaze"
+   ]
+  }
+ ],
+ "attributesByType": {
+  "*-soulrend": {
+   "spell": "soulrend",
+   "school": "necromancy",
+   "requiredKnown": 3,
+   "studySeconds": 6
+  },
+  "*-raisehorde": {
+   "spell": "raisehorde",
+   "school": "necromancy",
+   "requiredKnown": 4,
+   "studySeconds": 6
+  },
+  "*-deathsdoor": {
+   "spell": "deathsdoor",
+   "school": "abjuration",
+   "requiredKnown": 2,
+   "studySeconds": 6
+  },
+  "*-bloodpact": {
+   "spell": "bloodpact",
+   "school": "necromancy",
+   "requiredKnown": 2,
+   "studySeconds": 6
+  },
+  "*-voidstep": {
+   "spell": "voidstep",
+   "school": "conjuration",
+   "requiredKnown": 2,
+   "studySeconds": 6
+  },
+  "*-witherblight": {
+   "spell": "witherblight",
+   "school": "necromancy",
+   "requiredKnown": 5,
+   "studySeconds": 6
+  },
+  "*-voidgaze": {
+   "spell": "voidgaze",
+   "school": "divination",
+   "requiredKnown": 2,
+   "studySeconds": 6
+  }
+ },
+ "creativeinventory": {
+  "general": [
+   "*"
+  ],
+  "items": [
+   "*"
+  ],
+  "runeloretab": [
+   "*"
+  ]
+ },
+ "maxstacksize": 1,
+ "shape": {
+  "base": "game:item/lore/scroll-plain"
+ },
+ "guiTransform": {
+  "rotation": {
+   "x": -19,
+   "y": -59,
+   "z": 20
+  },
+  "origin": {
+   "x": 0.48,
+   "y": 0.05,
+   "z": 0.52
+  },
+  "scale": 2.4
+ },
+ "tpHandTransform": {
+  "translation": {
+   "x": -0.75,
+   "y": -0.08,
+   "z": -0.63
+  },
+  "rotation": {
+   "x": -56,
+   "y": -8,
+   "z": -8
+  },
+  "origin": {
+   "x": 0.5,
+   "y": 0.1,
+   "z": 0.5
+  },
+  "scale": 0.8
+ }
+}

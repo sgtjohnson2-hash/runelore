@@ -1,0 +1,21 @@
+{
+    "code": "invoketrust",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-fire": 12,
+      "runelore:rune-air": 12,
+      "runelore:rune-delta": 1
+    },
+    "reagentnames": [
+      "runelore:item-rune-fire",
+      "runelore:item-rune-air",
+      "runelore:item-rune-delta"
+    ],
+    "langCode": "invoketrustdsc",
+    "spelltype": "util",
+    "spelltier": 4,
+    "cooldownms": 90000
+  },
+    "imgpath": "invoketrust"
+}

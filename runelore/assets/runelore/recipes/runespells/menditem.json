@@ -1,0 +1,21 @@
+{
+    "code": "menditem",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-fire": 24,
+      "runelore:rune-balance": 12,
+      "runelore:rune-epsilon": 4
+    },
+    "reagentnames": [
+      "runelore:item-rune-fire",
+      "runelore:item-rune-balance",
+      "runelore:item-rune-epsilon"
+    ],
+    "langCode": "menditemdsc",
+    "spelltype": "util",
+    "spelltier": 5,
+    "cooldownms": 600000
+  },
+    "imgpath": "menditem"
+}

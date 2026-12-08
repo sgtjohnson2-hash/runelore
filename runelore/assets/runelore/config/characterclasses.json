@@ -1,0 +1,65 @@
+[
+ {
+  "code": "runelore-evoker",
+  "traits": [
+   "runelore-evocation",
+   "runelore-quickcasting",
+   "runelore-bookish",
+   "frail"
+  ],
+  "gear": []
+ },
+ {
+  "code": "runelore-hearthwarden",
+  "traits": [
+   "runelore-restoration",
+   "runelore-bookish"
+  ],
+  "gear": []
+ },
+ {
+  "code": "runelore-druid",
+  "traits": [
+   "runelore-nature",
+   "forager",
+   "runelore-bookish"
+  ],
+  "gear": []
+ },
+ {
+  "code": "runelore-wardkeeper",
+  "traits": [
+   "runelore-warding",
+   "runelore-bookish"
+  ],
+  "gear": []
+ },
+ {
+  "code": "runelore-artificer",
+  "traits": [
+   "runelore-making",
+   "tinkerer",
+   "weak"
+  ],
+  "gear": []
+ },
+ {
+  "code": "runelore-seer",
+  "traits": [
+   "runelore-sight",
+   "runelore-quickcasting",
+   "frail",
+   "nervous"
+  ],
+  "gear": []
+ },
+ {
+  "code": "runelore-necromancer",
+  "traits": [
+   "runelore-deathcraft",
+   "runelore-gravepallor",
+   "frail"
+  ],
+  "gear": []
+ }
+]

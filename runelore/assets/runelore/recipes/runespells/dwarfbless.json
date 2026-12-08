@@ -1,0 +1,19 @@
+{
+    "code": "dwarfbless",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-earth": 8,
+      "runelore:rune-beta": 4
+    },
+    "reagentnames": [
+      "runelore:item-rune-earth",
+      "runelore:item-rune-beta"
+    ],
+    "langCode": "dwarfblessdsc",
+    "spelltype": "supp",
+    "spelltier": 2,
+    "cooldownms": 90000
+  },
+    "imgpath": "dwarfbless"
+}

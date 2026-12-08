@@ -1,0 +1,54 @@
+[
+    {
+        "code": "makefirerune-peat",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 8 },
+            "reagents": {
+                "game:peatbrick": 1
+            },
+            "outputs": {
+                "runelore:rune-fire": 8
+            }
+        }
+    },
+    {
+        "code": "makefirerune-char",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 32 },
+            "reagents": {
+                "game:powder-charcoal": 1
+            },
+            "outputs": {
+                "runelore:rune-fire": 32
+            }
+        }
+    },
+    {
+        "code": "makefirerune-brown",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 32 },
+            "reagents": {
+                "game:ore-lignite": 1
+            },
+            "outputs": {
+                "runelore:rune-fire": 32
+            }
+        }
+    },
+    {
+        "code": "makefirerune-black",
+        "enabled": true,
+        "attributes": {
+          "catalyst": { "runelore:rune-blank": 32 },
+            "reagents": {
+                "game:ore-bituminouscoal": 1
+            },
+            "outputs": {
+                "runelore:rune-fire": 32
+            }
+        }
+    }
+]

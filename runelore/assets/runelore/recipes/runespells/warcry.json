@@ -1,0 +1,21 @@
+{
+    "code": "warcry",
+    "enabled": true,
+  "attributes": {
+    "reagents": {
+      "runelore:rune-earth": 6,
+      "runelore:rune-fire": 6,
+      "runelore:rune-gamma": 1
+    },
+    "reagentnames": [
+      "runelore:item-rune-earth",
+      "runelore:item-rune-fire",
+      "runelore:item-rune-gamma"
+    ],
+    "langCode": "warcrydsc",
+    "spelltype": "supp",
+    "spelltier": 3,
+    "cooldownms": 60000
+  },
+    "imgpath": "warcry"
+}

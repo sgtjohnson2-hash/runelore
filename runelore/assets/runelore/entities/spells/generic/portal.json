@@ -1,0 +1,37 @@
+{
+  "code": "portal",
+  "class": "runeloreportal",
+  "hitboxSize": {
+    "x": 1.2,
+    "y": 2.2
+  },
+  "client": {
+    "renderer": "Shape",
+    "shape": {
+      "base": "entity/spellball"
+    },
+    "textures": {
+      "allface": {
+        "base": "entity/spellballs/rl-arcane"
+      }
+    },
+    "size": 0.9,
+    "behaviors": [
+      {
+        "code": "interpolateposition"
+      }
+    ],
+    "animations": [
+      {
+        "code": "idle",
+        "animation": "idle",
+        "triggeredBy": {
+          "defaultAnim": true
+        }
+      }
+    ]
+  },
+  "server": {
+    "behaviors": []
+  }
+}
