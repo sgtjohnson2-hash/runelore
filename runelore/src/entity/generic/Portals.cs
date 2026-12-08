@@ -112,8 +112,10 @@ namespace runelore
                     var caster = spawnedBy;
                     caster.TeleportToDouble(to.X, to.Y, to.Z, () =>
                     {
+                        // Arrived; if the anchor is inside something, step up to open ground the proper way
+                        // (setting the position directly leaves the body listed in the old chunk, and the save holds two)
                         var stand = Portals.Standable(caster.World.BlockAccessor, to);
-                        caster.Pos.SetPos(stand);
+                        if (stand.SquareDistanceTo(caster.Pos.XYZ) > 0.01) caster.TeleportToDouble(stand.X, stand.Y, stand.Z);
                         Burst(stand);
                     });
                 }
